@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Emitting Wave 2 (glowing cyan / light stroke) -->
+    <path
+        android:pathData="M34,44 A24,24 0 0,1 74,44"
+        android:strokeWidth="4"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Inner Emitting Wave 1 (glowing orange / light stroke) -->
+    <path
+        android:pathData="M42,48 A14,14 0 0,1 66,48"
+        android:strokeWidth="4"
+        android:strokeColor="#FF6F00"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Central Node Point (gold solid circle) -->
+    <path
+        android:pathData="M54,54 m-5,0 a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0"
+        android:fillColor="#FFD600" />
+
+    <!-- Sleek Tech Triangular Tower Structure (silver/white solid) -->
+    <path
+        android:pathData="M54,58 L46,80 L62,80 Z"
+        android:fillColor="#FFFFFF" />
+        
+    <path
+        android:pathData="M52,58 H56 V80 H52 Z"
+        android:fillColor="#00E5FF" />
+</vector>

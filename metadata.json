@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Network Manager",
+  "description": "Advanced high-performance Telegram network control and automation dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
